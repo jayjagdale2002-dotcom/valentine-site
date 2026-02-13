@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Modak ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+font-family:Poppins;
+background:linear-gradient(to bottom,#ffe0ec,#ffffff);
+text-align:center;
+color:#333;
+scroll-behavior:smooth;
+}
+
+section{
+padding:160px 20px;
+}
+
+h1{
+font-family:'Great Vibes',cursive;
+font-size:4em;
+color:#ff4d88;
+margin-bottom:20px;
+}
+
+p{
+font-size:1.5em;
+max-width:900px;
+margin:auto;
+line-height:1.9;
+}
+
+.gallery{
+width:95%;
+margin:auto;
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.gallery img{
+width:280px;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,0.2);
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+.slider{
+margin-top:40px;
+}
+
+.slide{
+display:none;
+max-width:520px;
+width:90%;
+margin:auto;
+border-radius:25px;
+box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+
+.active{
+display:block;
+}
+
+.line{
+width:60%;
+height:2px;
+background:#ffd1e0;
+margin:100px auto;
+}
+
+.heart{
+position:fixed;
+color:#ff4d88;
+animation:float 6s linear infinite;
+font-size:20px;
+pointer-events:none;
+}
+
+@keyframes float{
+0%{transform:translateY(100vh);opacity:1;}
+100%{transform:translateY(-10vh);opacity:0;}
+}
+
+.final{
+font-size:3em;
+font-family:'Great Vibes';
+color:#ff4d88;
+margin-top:120px;
+}
+
+button{
+padding:20px 50px;
+font-size:22px;
+border:none;
+background:#ff4d88;
+color:white;
+border-radius:40px;
+cursor:pointer;
+margin-top:40px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<section>
+<h1>This isn’t a website.</h1>
+<p>
+It’s every reason I love you.<br><br>
+Not just one moment. Not just one reason.<br><br>
+But every little thing about you that slowly became my favorite part of life.
+</p>
+</section>
+
+<div class="line"></div>
+
+<section>
+<h1>Hi Modak ❤️</h1>
+<p>
+I met you on 5 September 2024 at college.<br><br>
+At that moment it felt normal.<br>
+Just another day. Just another conversation.<br><br>
+But I didn’t know that day would quietly become one of the most important chapters of my life.<br><br>
+Because that was the day everything slowly began to change… without me realizing.
+</p>
+</section>
+
+<div class="line"></div>
+
+<section>
+<h1>Something About You</h1>
+<p>
+There wasn’t one exact moment when I fell for you.<br><br>
+It wasn’t one smile.<br>
+It wasn’t one laugh.<br>
+It wasn’t one conversation.<br><br>
+It was everything.<br><br>
+Somewhere between all those little moments…<br>
+you became someone my heart chose on its own.
+</p>
+</section>
+
+<div class="line"></div>
+
+<section>
+<h1>Our Memories</h1>
+<p>
+Every photo here is a piece of my favorite story.<br>
+A memory I would relive again and again if I could.
+</p>
+
+<div class="gallery" id="together"></div>
+</section>
+
+<div class="line"></div>
+
+<section>
+<h1>The Truth</h1>
+<p>
+You don’t even realize how many of my smiles exist because of you.<br><br>
+How many days became better because you were part of them.<br><br>
+And maybe you never noticed…<br>
+but you slowly became someone I never want to lose.
+</p>
+</section>
+
+<div class="line"></div>
+
+<section>
+<h1>Only You ❤️</h1>
+<p>
+Out of everyone in this world…<br><br>
+my heart somehow chose you.<br><br>
+And honestly?<br><br>
+If I had to choose again…<br>
+I’d still choose you every single time.
+</p>
+
+<div class="slider" id="slider"></div>
+</section>
+
+<div class="line"></div>
+
+<section>
+<h1>Future</h1>
+<p>
+I don’t know what life will look like tomorrow.<br>
+I don’t know what will change.<br><br>
+But I know one thing for sure…<br><br>
+If you’re there beside me,<br>
+I’ll be okay.
+</p>
+</section>
+
+<div class="line"></div>
+
+<section>
+
+<h1>Before This Ends...</h1>
+
+<p>
+After all these memories…<br><br>
+all these smiles…<br>
+all these moments…<br><br>
+
+there’s just one thing left I want to ask you.<br><br>
+
+Because some questions<br>
+are meant to be asked<br>
+when your heart is sure.
+</p>
+
+<h1 style="margin-top:80px;">Will you be my Valentine? ❤️</h1>
+
+<button onclick="showLove()">Yes ❤️</button>
+
+<h1 id="answer" style="display:none;margin-top:60px;">
+I knew it 😌💖
+</h1>
+
+</section>
+
+<div class="line"></div>
+
+<section>
+<p class="final">
+This story is my favorite because it’s ours.
+</p>
+</section>
+
+<script>
+
+/* floating hearts background */
+setInterval(()=>{
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),6000);
+},400);
+
+
+/* together photos */
+let together=document.getElementById("together");
+for(let i=1;i<=22;i++){
+let img=document.createElement("img");
+img.src="memories/"+i+".jpeg";
+img.onerror=function(){this.remove();}
+together.appendChild(img);
+}
+
+/* slideshow */
+let slider=document.getElementById("slider");
+for(let i=23;i<=30;i++){
+let img=document.createElement("img");
+img.src="memories/"+i+".jpeg";
+img.className="slide";
+img.onerror=function(){this.remove();}
+slider.appendChild(img);
+}
+
+let slides=document.querySelectorAll(".slide");
+let index=0;
+
+function showSlide(){
+slides.forEach(s=>s.classList.remove("active"));
+if(slides.length>0){
+slides[index].classList.add("active");
+index=(index+1)%slides.length;
+}
+}
+setInterval(showSlide,2500);
+showSlide();
+
+/* final button hearts explosion */
+function showLove(){
+document.getElementById("answer").style.display="block";
+
+for(let i=0;i<40;i++){
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*35+25)+"px";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),3000);
+}
+}
+
+</script>
+
+</body>
+</html>
+
+
